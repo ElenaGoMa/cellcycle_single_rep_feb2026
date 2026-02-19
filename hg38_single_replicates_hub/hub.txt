@@ -1,0 +1,5 @@
+hub cellcycle_single_replicates 
+shortLabel cellcycle_single_replicates
+longLabel cellcycle_single_replicates
+genomesFile genomes.txt
+email e.gomez-marin@lms.mrc.ac.uk
