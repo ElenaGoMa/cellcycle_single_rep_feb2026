@@ -1,9 +1,9 @@
 
 
 track annotations
-shortLabel annotations
-longLabel annotations
-type bigBed
+shortLabel Consensus Clusters
+longLabel CAGE Consensus Clusters with gene names (IQ range)
+type bigBed 12
 autoScale on
 visibility full
 compositeTrack on
@@ -11,214 +11,23 @@ compositeTrack on
     track iqtrack_cc_genes
     parent annotations on
     bigDataUrl annotations/iqtrack_cc_genes.bb
-    shortLabel iqtrack_cc_genes
-    longLabel iqtrack_cc_genes
-    type bigBed
+    shortLabel IQ Track
+    longLabel Consensus Clusters (IQ range, gene names)
+    type bigBed 12
     color 0,0,0
     visibility full
     maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-
-track nuclear_minus
-shortLabel nuclear_minus
-longLabel nuclear_minus
-type bigWig
-autoScale on
-visibility full
-compositeTrack on
-
-    track B_nG0.minus
-    parent nuclear_minus on
-    bigDataUrl CAGE/B_nG0.minus.bw
-    shortLabel B_nG0.minus
-    longLabel B_nG0.minus
-    type bigWig
-    color 0,0,255
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track B_nG1.minus
-    parent nuclear_minus on
-    bigDataUrl CAGE/B_nG1.minus.bw
-    shortLabel B_nG1.minus
-    longLabel B_nG1.minus
-    type bigWig
-    color 0,0,255
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track B_nG2.minus
-    parent nuclear_minus on
-    bigDataUrl CAGE/B_nG2.minus.bw
-    shortLabel B_nG2.minus
-    longLabel B_nG2.minus
-    type bigWig
-    color 0,0,255
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track B_nS.minus
-    parent nuclear_minus on
-    bigDataUrl CAGE/B_nS.minus.bw
-    shortLabel B_nS.minus
-    longLabel B_nS.minus
-    type bigWig
-    color 0,0,255
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track E_nG0_1.minus
-    parent nuclear_minus on
-    bigDataUrl CAGE/E_nG0_1.minus.bw
-    shortLabel E_nG0_1.minus
-    longLabel E_nG0_1.minus
-    type bigWig
-    color 0,0,255
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track E_nG0_2.minus
-    parent nuclear_minus on
-    bigDataUrl CAGE/E_nG0_2.minus.bw
-    shortLabel E_nG0_2.minus
-    longLabel E_nG0_2.minus
-    type bigWig
-    color 0,0,255
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track E_nM_2.minus
-    parent nuclear_minus on
-    bigDataUrl CAGE/E_nM_2.minus.bw
-    shortLabel E_nM_2.minus
-    longLabel E_nM_2.minus
-    type bigWig
-    color 0,0,255
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track E_nS_A1.minus
-    parent nuclear_minus on
-    bigDataUrl CAGE/E_nS_A1.minus.bw
-    shortLabel E_nS_A1.minus
-    longLabel E_nS_A1.minus
-    type bigWig
-    color 0,0,255
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track E_nS_A2.minus
-    parent nuclear_minus on
-    bigDataUrl CAGE/E_nS_A2.minus.bw
-    shortLabel E_nS_A2.minus
-    longLabel E_nS_A2.minus
-    type bigWig
-    color 0,0,255
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track E_nS_B1.minus
-    parent nuclear_minus on
-    bigDataUrl CAGE/E_nS_B1.minus.bw
-    shortLabel E_nS_B1.minus
-    longLabel E_nS_B1.minus
-    type bigWig
-    color 0,0,255
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track E_nS_B2.minus
-    parent nuclear_minus on
-    bigDataUrl CAGE/E_nS_B2.minus.bw
-    shortLabel E_nS_B2.minus
-    longLabel E_nS_B2.minus
-    type bigWig
-    color 0,0,255
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track E_nS.minus
-    parent nuclear_minus on
-    bigDataUrl CAGE/E_nS.minus.bw
-    shortLabel E_nS.minus
-    longLabel E_nS.minus
-    type bigWig
-    color 0,0,255
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track F_nG1.minus
-    parent nuclear_minus on
-    bigDataUrl CAGE/F_nG1.minus.bw
-    shortLabel F_nG1.minus
-    longLabel F_nG1.minus
-    type bigWig
-    color 0,0,255
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track F_nG2.minus
-    parent nuclear_minus on
-    bigDataUrl CAGE/F_nG2.minus.bw
-    shortLabel F_nG2.minus
-    longLabel F_nG2.minus
-    type bigWig
-    color 0,0,255
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track F_nS.minus
-    parent nuclear_minus on
-    bigDataUrl CAGE/F_nS.minus.bw
-    shortLabel F_nS.minus
-    longLabel F_nS.minus
-    type bigWig
-    color 0,0,255
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
 
 
 track nuclear_plus
 shortLabel nuclear_plus
-longLabel nuclear_plus
+longLabel Nuclear CAGE (plus strand)
 type bigWig
 autoScale on
 visibility full
 compositeTrack on
 
-    track B_nG0.plus
+    track 01.B_nG0.plus
     parent nuclear_plus on
     bigDataUrl CAGE/B_nG0.plus.bw
     shortLabel B_nG0.plus
@@ -230,43 +39,7 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track B_nG1.plus
-    parent nuclear_plus on
-    bigDataUrl CAGE/B_nG1.plus.bw
-    shortLabel B_nG1.plus
-    longLabel B_nG1.plus
-    type bigWig
-    color 255,0,0
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track B_nG2.plus
-    parent nuclear_plus on
-    bigDataUrl CAGE/B_nG2.plus.bw
-    shortLabel B_nG2.plus
-    longLabel B_nG2.plus
-    type bigWig
-    color 255,0,0
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track B_nS.plus
-    parent nuclear_plus on
-    bigDataUrl CAGE/B_nS.plus.bw
-    shortLabel B_nS.plus
-    longLabel B_nS.plus
-    type bigWig
-    color 255,0,0
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track E_nG0_1.plus
+    track 02.E_nG0_1.plus
     parent nuclear_plus on
     bigDataUrl CAGE/E_nG0_1.plus.bw
     shortLabel E_nG0_1.plus
@@ -278,7 +51,7 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track E_nG0_2.plus
+    track 03.E_nG0_2.plus
     parent nuclear_plus on
     bigDataUrl CAGE/E_nG0_2.plus.bw
     shortLabel E_nG0_2.plus
@@ -290,11 +63,11 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track E_nM_2.plus
+    track 04.B_nG1.plus
     parent nuclear_plus on
-    bigDataUrl CAGE/E_nM_2.plus.bw
-    shortLabel E_nM_2.plus
-    longLabel E_nM_2.plus
+    bigDataUrl CAGE/B_nG1.plus.bw
+    shortLabel B_nG1.plus
+    longLabel B_nG1.plus
     type bigWig
     color 255,0,0
     visibility full
@@ -302,67 +75,7 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track E_nS_A1.plus
-    parent nuclear_plus on
-    bigDataUrl CAGE/E_nS_A1.plus.bw
-    shortLabel E_nS_A1.plus
-    longLabel E_nS_A1.plus
-    type bigWig
-    color 255,0,0
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track E_nS_A2.plus
-    parent nuclear_plus on
-    bigDataUrl CAGE/E_nS_A2.plus.bw
-    shortLabel E_nS_A2.plus
-    longLabel E_nS_A2.plus
-    type bigWig
-    color 255,0,0
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track E_nS_B1.plus
-    parent nuclear_plus on
-    bigDataUrl CAGE/E_nS_B1.plus.bw
-    shortLabel E_nS_B1.plus
-    longLabel E_nS_B1.plus
-    type bigWig
-    color 255,0,0
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track E_nS_B2.plus
-    parent nuclear_plus on
-    bigDataUrl CAGE/E_nS_B2.plus.bw
-    shortLabel E_nS_B2.plus
-    longLabel E_nS_B2.plus
-    type bigWig
-    color 255,0,0
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track E_nS.plus
-    parent nuclear_plus on
-    bigDataUrl CAGE/E_nS.plus.bw
-    shortLabel E_nS.plus
-    longLabel E_nS.plus
-    type bigWig
-    color 255,0,0
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track F_nG1.plus
+    track 05.F_nG1.plus
     parent nuclear_plus on
     bigDataUrl CAGE/F_nG1.plus.bw
     shortLabel F_nG1.plus
@@ -374,11 +87,11 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track F_nG2.plus
+    track 06.B_nS.plus
     parent nuclear_plus on
-    bigDataUrl CAGE/F_nG2.plus.bw
-    shortLabel F_nG2.plus
-    longLabel F_nG2.plus
+    bigDataUrl CAGE/B_nS.plus.bw
+    shortLabel B_nS.plus
+    longLabel B_nS.plus
     type bigWig
     color 255,0,0
     visibility full
@@ -386,7 +99,7 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track F_nS.plus
+    track 07.F_nS.plus
     parent nuclear_plus on
     bigDataUrl CAGE/F_nS.plus.bw
     shortLabel F_nS.plus
@@ -398,20 +111,116 @@ compositeTrack on
     autoscale group
     autoScale on
 
+    track 08.E_nS.plus
+    parent nuclear_plus on
+    bigDataUrl CAGE/E_nS.plus.bw
+    shortLabel E_nS.plus
+    longLabel E_nS.plus
+    type bigWig
+    color 255,0,0
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
 
-track total_minus
-shortLabel total_minus
-longLabel total_minus
+    track 09.E_nS_A1.plus
+    parent nuclear_plus on
+    bigDataUrl CAGE/E_nS_A1.plus.bw
+    shortLabel E_nS_A1.plus
+    longLabel E_nS_A1.plus
+    type bigWig
+    color 255,0,0
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 10.E_nS_A2.plus
+    parent nuclear_plus on
+    bigDataUrl CAGE/E_nS_A2.plus.bw
+    shortLabel E_nS_A2.plus
+    longLabel E_nS_A2.plus
+    type bigWig
+    color 255,0,0
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 11.E_nS_B1.plus
+    parent nuclear_plus on
+    bigDataUrl CAGE/E_nS_B1.plus.bw
+    shortLabel E_nS_B1.plus
+    longLabel E_nS_B1.plus
+    type bigWig
+    color 255,0,0
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 12.E_nS_B2.plus
+    parent nuclear_plus on
+    bigDataUrl CAGE/E_nS_B2.plus.bw
+    shortLabel E_nS_B2.plus
+    longLabel E_nS_B2.plus
+    type bigWig
+    color 255,0,0
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 13.B_nG2.plus
+    parent nuclear_plus on
+    bigDataUrl CAGE/B_nG2.plus.bw
+    shortLabel B_nG2.plus
+    longLabel B_nG2.plus
+    type bigWig
+    color 255,0,0
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 14.F_nG2.plus
+    parent nuclear_plus on
+    bigDataUrl CAGE/F_nG2.plus.bw
+    shortLabel F_nG2.plus
+    longLabel F_nG2.plus
+    type bigWig
+    color 255,0,0
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 15.E_nM_2.plus
+    parent nuclear_plus on
+    bigDataUrl CAGE/E_nM_2.plus.bw
+    shortLabel E_nM_2.plus
+    longLabel E_nM_2.plus
+    type bigWig
+    color 255,0,0
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+
+track nuclear_minus
+shortLabel nuclear_minus
+longLabel Nuclear CAGE (minus strand)
 type bigWig
 autoScale on
 visibility full
 compositeTrack on
 
-    track B_tG0.minus
-    parent total_minus on
-    bigDataUrl CAGE/B_tG0.minus.bw
-    shortLabel B_tG0.minus
-    longLabel B_tG0.minus
+    track 01.B_nG0.minus
+    parent nuclear_minus on
+    bigDataUrl CAGE/B_nG0.minus.bw
+    shortLabel B_nG0.minus
+    longLabel B_nG0.minus
     type bigWig
     color 0,0,255
     visibility full
@@ -419,11 +228,11 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track B_tG1.minus
-    parent total_minus on
-    bigDataUrl CAGE/B_tG1.minus.bw
-    shortLabel B_tG1.minus
-    longLabel B_tG1.minus
+    track 02.E_nG0_1.minus
+    parent nuclear_minus on
+    bigDataUrl CAGE/E_nG0_1.minus.bw
+    shortLabel E_nG0_1.minus
+    longLabel E_nG0_1.minus
     type bigWig
     color 0,0,255
     visibility full
@@ -431,11 +240,11 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track B_tG2.minus
-    parent total_minus on
-    bigDataUrl CAGE/B_tG2.minus.bw
-    shortLabel B_tG2.minus
-    longLabel B_tG2.minus
+    track 03.E_nG0_2.minus
+    parent nuclear_minus on
+    bigDataUrl CAGE/E_nG0_2.minus.bw
+    shortLabel E_nG0_2.minus
+    longLabel E_nG0_2.minus
     type bigWig
     color 0,0,255
     visibility full
@@ -443,11 +252,11 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track B_tM_1.minus
-    parent total_minus on
-    bigDataUrl CAGE/B_tM_1.minus.bw
-    shortLabel B_tM_1.minus
-    longLabel B_tM_1.minus
+    track 04.B_nG1.minus
+    parent nuclear_minus on
+    bigDataUrl CAGE/B_nG1.minus.bw
+    shortLabel B_nG1.minus
+    longLabel B_nG1.minus
     type bigWig
     color 0,0,255
     visibility full
@@ -455,11 +264,11 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track B_tM_2.minus
-    parent total_minus on
-    bigDataUrl CAGE/B_tM_2.minus.bw
-    shortLabel B_tM_2.minus
-    longLabel B_tM_2.minus
+    track 05.F_nG1.minus
+    parent nuclear_minus on
+    bigDataUrl CAGE/F_nG1.minus.bw
+    shortLabel F_nG1.minus
+    longLabel F_nG1.minus
     type bigWig
     color 0,0,255
     visibility full
@@ -467,11 +276,11 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track B_tS.minus
-    parent total_minus on
-    bigDataUrl CAGE/B_tS.minus.bw
-    shortLabel B_tS.minus
-    longLabel B_tS.minus
+    track 06.B_nS.minus
+    parent nuclear_minus on
+    bigDataUrl CAGE/B_nS.minus.bw
+    shortLabel B_nS.minus
+    longLabel B_nS.minus
     type bigWig
     color 0,0,255
     visibility full
@@ -479,11 +288,11 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track E_tG0.minus
-    parent total_minus on
-    bigDataUrl CAGE/E_tG0.minus.bw
-    shortLabel E_tG0.minus
-    longLabel E_tG0.minus
+    track 07.F_nS.minus
+    parent nuclear_minus on
+    bigDataUrl CAGE/F_nS.minus.bw
+    shortLabel F_nS.minus
+    longLabel F_nS.minus
     type bigWig
     color 0,0,255
     visibility full
@@ -491,11 +300,11 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track E_tG1.minus
-    parent total_minus on
-    bigDataUrl CAGE/E_tG1.minus.bw
-    shortLabel E_tG1.minus
-    longLabel E_tG1.minus
+    track 08.E_nS.minus
+    parent nuclear_minus on
+    bigDataUrl CAGE/E_nS.minus.bw
+    shortLabel E_nS.minus
+    longLabel E_nS.minus
     type bigWig
     color 0,0,255
     visibility full
@@ -503,11 +312,11 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track E_tG2.minus
-    parent total_minus on
-    bigDataUrl CAGE/E_tG2.minus.bw
-    shortLabel E_tG2.minus
-    longLabel E_tG2.minus
+    track 09.E_nS_A1.minus
+    parent nuclear_minus on
+    bigDataUrl CAGE/E_nS_A1.minus.bw
+    shortLabel E_nS_A1.minus
+    longLabel E_nS_A1.minus
     type bigWig
     color 0,0,255
     visibility full
@@ -515,11 +324,71 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track E_tS.minus
-    parent total_minus on
-    bigDataUrl CAGE/E_tS.minus.bw
-    shortLabel E_tS.minus
-    longLabel E_tS.minus
+    track 10.E_nS_A2.minus
+    parent nuclear_minus on
+    bigDataUrl CAGE/E_nS_A2.minus.bw
+    shortLabel E_nS_A2.minus
+    longLabel E_nS_A2.minus
+    type bigWig
+    color 0,0,255
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 11.E_nS_B1.minus
+    parent nuclear_minus on
+    bigDataUrl CAGE/E_nS_B1.minus.bw
+    shortLabel E_nS_B1.minus
+    longLabel E_nS_B1.minus
+    type bigWig
+    color 0,0,255
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 12.E_nS_B2.minus
+    parent nuclear_minus on
+    bigDataUrl CAGE/E_nS_B2.minus.bw
+    shortLabel E_nS_B2.minus
+    longLabel E_nS_B2.minus
+    type bigWig
+    color 0,0,255
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 13.B_nG2.minus
+    parent nuclear_minus on
+    bigDataUrl CAGE/B_nG2.minus.bw
+    shortLabel B_nG2.minus
+    longLabel B_nG2.minus
+    type bigWig
+    color 0,0,255
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 14.F_nG2.minus
+    parent nuclear_minus on
+    bigDataUrl CAGE/F_nG2.minus.bw
+    shortLabel F_nG2.minus
+    longLabel F_nG2.minus
+    type bigWig
+    color 0,0,255
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 15.E_nM_2.minus
+    parent nuclear_minus on
+    bigDataUrl CAGE/E_nM_2.minus.bw
+    shortLabel E_nM_2.minus
+    longLabel E_nM_2.minus
     type bigWig
     color 0,0,255
     visibility full
@@ -530,13 +399,13 @@ compositeTrack on
 
 track total_plus
 shortLabel total_plus
-longLabel total_plus
+longLabel Total CAGE (plus strand)
 type bigWig
 autoScale on
 visibility full
 compositeTrack on
 
-    track B_tG0.plus
+    track 01.B_tG0.plus
     parent total_plus on
     bigDataUrl CAGE/B_tG0.plus.bw
     shortLabel B_tG0.plus
@@ -548,67 +417,7 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track B_tG1.plus
-    parent total_plus on
-    bigDataUrl CAGE/B_tG1.plus.bw
-    shortLabel B_tG1.plus
-    longLabel B_tG1.plus
-    type bigWig
-    color 255,0,0
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track B_tG2.plus
-    parent total_plus on
-    bigDataUrl CAGE/B_tG2.plus.bw
-    shortLabel B_tG2.plus
-    longLabel B_tG2.plus
-    type bigWig
-    color 255,0,0
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track B_tM_1.plus
-    parent total_plus on
-    bigDataUrl CAGE/B_tM_1.plus.bw
-    shortLabel B_tM_1.plus
-    longLabel B_tM_1.plus
-    type bigWig
-    color 255,0,0
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track B_tM_2.plus
-    parent total_plus on
-    bigDataUrl CAGE/B_tM_2.plus.bw
-    shortLabel B_tM_2.plus
-    longLabel B_tM_2.plus
-    type bigWig
-    color 255,0,0
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track B_tS.plus
-    parent total_plus on
-    bigDataUrl CAGE/B_tS.plus.bw
-    shortLabel B_tS.plus
-    longLabel B_tS.plus
-    type bigWig
-    color 255,0,0
-    visibility full
-    maxHeightPixels 100:32:8
-    autoscale group
-    autoScale on
-
-    track E_tG0.plus
+    track 02.E_tG0.plus
     parent total_plus on
     bigDataUrl CAGE/E_tG0.plus.bw
     shortLabel E_tG0.plus
@@ -620,7 +429,19 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track E_tG1.plus
+    track 03.B_tG1.plus
+    parent total_plus on
+    bigDataUrl CAGE/B_tG1.plus.bw
+    shortLabel B_tG1.plus
+    longLabel B_tG1.plus
+    type bigWig
+    color 255,0,0
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 04.E_tG1.plus
     parent total_plus on
     bigDataUrl CAGE/E_tG1.plus.bw
     shortLabel E_tG1.plus
@@ -632,11 +453,11 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track E_tG2.plus
+    track 05.B_tS.plus
     parent total_plus on
-    bigDataUrl CAGE/E_tG2.plus.bw
-    shortLabel E_tG2.plus
-    longLabel E_tG2.plus
+    bigDataUrl CAGE/B_tS.plus.bw
+    shortLabel B_tS.plus
+    longLabel B_tS.plus
     type bigWig
     color 255,0,0
     visibility full
@@ -644,7 +465,7 @@ compositeTrack on
     autoscale group
     autoScale on
 
-    track E_tS.plus
+    track 06.E_tS.plus
     parent total_plus on
     bigDataUrl CAGE/E_tS.plus.bw
     shortLabel E_tS.plus
@@ -656,3 +477,179 @@ compositeTrack on
     autoscale group
     autoScale on
 
+    track 07.B_tG2.plus
+    parent total_plus on
+    bigDataUrl CAGE/B_tG2.plus.bw
+    shortLabel B_tG2.plus
+    longLabel B_tG2.plus
+    type bigWig
+    color 255,0,0
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 08.E_tG2.plus
+    parent total_plus on
+    bigDataUrl CAGE/E_tG2.plus.bw
+    shortLabel E_tG2.plus
+    longLabel E_tG2.plus
+    type bigWig
+    color 255,0,0
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 09.B_tM_1.plus
+    parent total_plus on
+    bigDataUrl CAGE/B_tM_1.plus.bw
+    shortLabel B_tM_1.plus
+    longLabel B_tM_1.plus
+    type bigWig
+    color 255,0,0
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 10.B_tM_2.plus
+    parent total_plus on
+    bigDataUrl CAGE/B_tM_2.plus.bw
+    shortLabel B_tM_2.plus
+    longLabel B_tM_2.plus
+    type bigWig
+    color 255,0,0
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+
+track total_minus
+shortLabel total_minus
+longLabel Total CAGE (minus strand)
+type bigWig
+autoScale on
+visibility full
+compositeTrack on
+
+    track 01.B_tG0.minus
+    parent total_minus on
+    bigDataUrl CAGE/B_tG0.minus.bw
+    shortLabel B_tG0.minus
+    longLabel B_tG0.minus
+    type bigWig
+    color 0,0,255
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 02.E_tG0.minus
+    parent total_minus on
+    bigDataUrl CAGE/E_tG0.minus.bw
+    shortLabel E_tG0.minus
+    longLabel E_tG0.minus
+    type bigWig
+    color 0,0,255
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 03.B_tG1.minus
+    parent total_minus on
+    bigDataUrl CAGE/B_tG1.minus.bw
+    shortLabel B_tG1.minus
+    longLabel B_tG1.minus
+    type bigWig
+    color 0,0,255
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 04.E_tG1.minus
+    parent total_minus on
+    bigDataUrl CAGE/E_tG1.minus.bw
+    shortLabel E_tG1.minus
+    longLabel E_tG1.minus
+    type bigWig
+    color 0,0,255
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 05.B_tS.minus
+    parent total_minus on
+    bigDataUrl CAGE/B_tS.minus.bw
+    shortLabel B_tS.minus
+    longLabel B_tS.minus
+    type bigWig
+    color 0,0,255
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 06.E_tS.minus
+    parent total_minus on
+    bigDataUrl CAGE/E_tS.minus.bw
+    shortLabel E_tS.minus
+    longLabel E_tS.minus
+    type bigWig
+    color 0,0,255
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 07.B_tG2.minus
+    parent total_minus on
+    bigDataUrl CAGE/B_tG2.minus.bw
+    shortLabel B_tG2.minus
+    longLabel B_tG2.minus
+    type bigWig
+    color 0,0,255
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 08.E_tG2.minus
+    parent total_minus on
+    bigDataUrl CAGE/E_tG2.minus.bw
+    shortLabel E_tG2.minus
+    longLabel E_tG2.minus
+    type bigWig
+    color 0,0,255
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 09.B_tM_1.minus
+    parent total_minus on
+    bigDataUrl CAGE/B_tM_1.minus.bw
+    shortLabel B_tM_1.minus
+    longLabel B_tM_1.minus
+    type bigWig
+    color 0,0,255
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
+
+    track 10.B_tM_2.minus
+    parent total_minus on
+    bigDataUrl CAGE/B_tM_2.minus.bw
+    shortLabel B_tM_2.minus
+    longLabel B_tM_2.minus
+    type bigWig
+    color 0,0,255
+    visibility full
+    maxHeightPixels 100:32:8
+    autoscale group
+    autoScale on
